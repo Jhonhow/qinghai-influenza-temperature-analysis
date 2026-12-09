@@ -29,6 +29,9 @@ The scripts may require local input and output paths to be configured before use
 ## Software
 
 The study analysis was conducted using R 4.5.1. Package versions from the original analysis environment were not available. When running the scripts, record the R and package versions in the active environment (for example, with `sessionInfo()`).
+## Supplementary analyses for the IJHEH submission
+
+The repository also includes the code for the common-sample temperature comparison, prefecture-omission analysis, alternative fixed-effects diagnostics, and the sensitivity analysis of the future-anomaly negative control. See [Supplementary analyses for the IJHEH submission](docs/IJHEH_SUPPLEMENTARY_ANALYSES.md) for the script, software versions, inputs and run order. Restricted county-week surveillance data and fitted model objects are not included.
 
 ## Reuse
 
